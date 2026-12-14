@@ -3,5 +3,5 @@ documentation: "https://risemend.com/developers/analytics"
 versions:
   # Newest first: the full SHA of the commit that holds the template.tpl to publish
   # (docs/tracking/03 section 6). Public repository: github.com/risemend/gtm-template.
-  - sha: e0674b73eb466b48e354b45b71149e4200434187
+  - sha: 5a6b31acca9d8e60055425f4b11de790533d51f8
     changeNotes: Initial release.

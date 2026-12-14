@@ -1,7 +1,7 @@
 homepage: "https://risemend.com"
 documentation: "https://risemend.com/developers/analytics"
 versions:
-  # Filled in the public template repository after its first commit: the full SHA of the
-  # commit that holds the template.tpl to publish, newest first (docs/tracking/03 section 6).
-  - sha: 0000000000000000000000000000000000000000
+  # Newest first: the full SHA of the commit that holds the template.tpl to publish
+  # (docs/tracking/03 section 6). Public repository: github.com/risemend/gtm-template.
+  - sha: e0674b73eb466b48e354b45b71149e4200434187
     changeNotes: Initial release.
